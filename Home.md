@@ -7,5 +7,7 @@ For some reason, opening these SVG files in CorelDraw shows really bad distortio
 
 Here is a link to a start on inverse kinematics (calculating the shoulder and elbow joint angles for a point in a plain through the center of the arm) with a Javascript simulation so you can see it work.
 https://www.khanacademy.org/computer-programming/inverse-kinematics-with-joint-angles/4789637330567168
+This page explains the math involved:
+http://www.learnaboutrobots.com/inverseKinematics.htm
 
 If anyone has any ideas, please share.
